@@ -5,14 +5,25 @@
 </p>
 
 <p align="center">
+  <a href="https://www.taxcut.fr/"><img src="https://img.shields.io/badge/TaxCut.fr-6ee28a?style=for-the-badge" alt="TaxCut.fr" /></a>
   <a href="https://cs2peek.com"><img src="https://img.shields.io/badge/CS2Peek.com-e9a23b?style=for-the-badge&logo=counterstrike&logoColor=10151d" alt="CS2Peek.com" /></a>
   <a href="https://the-forge.agency"><img src="https://img.shields.io/badge/The_Forge_Agency-111111?style=for-the-badge" alt="The Forge Agency" /></a>
   <a href="https://linkedin.com/in/vassili-joffroy"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 </p>
 
-I build products people actually use: a CS2 scouting site, a disk analyzer, an iPhone photo cleaner and a desktop app that runs a team of AI agents. Free, fast, no account, no telemetry.
+## 🧾 TaxCut, where I'm CTO
 
-## 🌟 Featured projects
+<a href="https://www.taxcut.fr/">
+  <img src="./images/taxcut-banner.jpeg" alt="TaxCut — Le meilleur expert fiscal, dans votre poche." width="100%" />
+</a>
+
+**[TaxCut](https://www.taxcut.fr/)** is the first AI-powered tax platform in France: answer a few questions, an AI tax assistant prepares your return, and a certified tax expert checks it and files it for you, with your maximum refund guaranteed. 1,000+ taxpayers served, rated 4.8/5 on Google.
+
+Based at **[Station F](https://stationf.co)** and backed by **[50 Partners](https://www.50partners.fr)**, **[Bpifrance](https://www.bpifrance.fr)**, **La French Tech Grand Paris**, **[WILCO](https://www.wilco.com)** and **Réseau Entreprendre Yvelines**.
+
+## 🌟 Side projects
+
+I also build products people actually use: a CS2 scouting site, a disk analyzer, an iPhone photo cleaner and a desktop app that runs a team of AI agents. Free, fast, no account, no telemetry.
 
 <table>
   <tr>
@@ -107,10 +118,6 @@ I build products people actually use: a CS2 scouting site, a disk analyzer, an i
 - 🧾 **CTO** of [TaxCut](https://www.taxcut.fr/), AI-powered tax filing for French taxpayers
 - 🚀 Building at **Station F**, Paris 🇫🇷, or wherever the Wi-Fi is good
 - 🎓 Self-taught full-stack developer, fueled by coffee ☕ and 5,000+ hours of Counter-Strike
-
-<a href="https://www.taxcut.fr/">
-  <img src="./images/taxcut-banner.jpeg" alt="TaxCut — Le meilleur expert fiscal, dans votre poche." width="100%" />
-</a>
 
 ## 🛠️ Tech stack
 
